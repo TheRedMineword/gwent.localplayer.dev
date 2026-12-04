@@ -13,12 +13,7 @@
 <body>
 
 <script>
-  // Where the MOTD data lives. The original script expected this as a global
-  // defined elsewhere. Set it to your real URL (must allow CORS if cross-origin).
   const GWENTURlMOTD = "motd.json";
-
-  // The original script styles phones via html.is-phone, which the host page
-  // normally sets. Inside a standalone iframe we detect it here.
   (function () {
     const mq = window.matchMedia("(max-width: 600px)");
     const apply = () => document.documentElement.classList.toggle("is-phone", mq.matches);
